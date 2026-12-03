@@ -1,4 +1,4 @@
-### Hi, I'm **`NanaMein`** 
+## Hi, I'm **`NanaMein`** 
 
 Former **Industrial Electronics & Automotive Diagnostics Technician** turned **AI & Backend Developer**.
 
@@ -16,6 +16,24 @@ Always curious, always building, and occasionally breaking things.
 * **Side Projects & Collaborations:** Happy to team up on interesting Python, FastAPI, and AI-powered projects.
 * **Building Stuff:** Open to freelance gigs, experiments, and turning random ideas into working software.
 * **Always Learning:** Exploring new tools, breaking things, fixing them, and learning along the way.
+
+---
+
+### Github Stats
+<table align="center">
+  <tr>
+    <td><img src="https://github-readme-stats.vercel.app/api?username=NanaMein&show_icons=true&theme=radical" /></td>
+    <td><img src="https://github-readme-streak-stats.herokuapp.com/?user=NanaMein&theme=radical" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NanaMein&layout=compact&theme=radical&hide_border=true" alt="Top Languages" /></td>
+  </tr>
+</table>
+
+---
+### Let's Connect
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alfycodes@outlook.com)
 
 ---
 
