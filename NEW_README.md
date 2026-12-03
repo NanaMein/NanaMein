@@ -1,3 +1,5 @@
+
+
 ## Hi, I'm **`NanaMein`** 
 
 Former **Industrial Electronics & Automotive Diagnostics Technician** turned **AI & Backend Developer**.
@@ -19,14 +21,25 @@ Always curious, always building, and occasionally breaking things.
 
 ---
 
+### YouTube Music Stats
+P.S. I'm a low-key fan of *`Cö shu Nie`*. 
+<p align="center">
+  <img width="200" alt="Screenshot 1" src="https://github.com/user-attachments/assets/7ac8cd48-b523-4999-8a9a-4affc99b4afc" />
+  <img width="200" alt="Screenshot 2" src="https://github.com/user-attachments/assets/843a62b3-a3c8-4ffb-b0f4-c4b6c2e09599" />
+  <img width="200" alt="Screenshot 3" src="https://github.com/user-attachments/assets/c8ea4f3f-59ab-48dc-8cbe-2cda6ea5b6b1" />
+  <img width="200"  alt="Screenshot 4" src="https://github.com/user-attachments/assets/fe8ab886-c6c2-4b51-bda4-fc28d64305e3" />
+</p>
+
+---
+
 ### Github Stats
 <table align="center">
   <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=NanaMein&show_icons=true&theme=radical" /></td>
-    <td><img src="https://github-readme-streak-stats.herokuapp.com/?user=NanaMein&theme=radical" /></td>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=NanaMein&show_icons=true&theme=radical" alt="GitHub Stats" /></td>
+    <td><img src="https://streak-stats.demolab.com/?user=NanaMein&theme=radical" alt="GitHub Streak" /></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NanaMein&layout=compact&theme=radical&hide_border=true" alt="Top Languages" /></td>
+    <td colspan="2" align="center"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NanaMein&layout=compact&theme=radical&hide_border=true" alt="Top Languages" /></td>
   </tr>
 </table>
 
