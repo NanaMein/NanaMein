@@ -1,79 +1,116 @@
-## 👋 Konnichi wa, Visitor-san!
-
-> *"Difficulty and friction are the price of growth; my path as an AI Engineer is forged through real-world struggles."*
-
-I'm **NanaMein** — AI & Backend Engineer 🛠️🤖  
-Building practical, resilient AI backends and automated workflows driven by root-cause problem solving and real-world operational friction.
 
 
-## 🎯 Engineering Mission & Philosophy
+## Hi, I'm **`NanaMein`** 
 
-- 💡 **Problem-Driven Engineering:** I view real-world difficulty and operational friction as the ultimate blueprint for software. Engineering isn't just about syntax—it's about building practical solutions to eliminate genuine human and operational bottlenecks.
-- 🛠️ **Root-Cause Diagnostic Mindset:** Informed by hands-on technical troubleshooting, I approach backend architectures and AI pipelines with disciplined fault isolation—focusing on system reliability, performance, and long-term stability.
-- 🌱 **Growth Through Friction:** Embracing complex challenges and continuous learning to bridge the gap between raw AI capabilities and production-ready applications.
+Former **Industrial Electronics & Automotive Diagnostics Technician** turned **AI & Backend Developer**.
 
+I initially got into AI as a way to future-proof my career, but somewhere along the way, I fell in love with coding and building things.
 
-## 🛠️ Tech Stack & Ecosystem
+Now I'm exploring the world of AI, backend development, and automation — turning ideas into working projects, experimenting with new technologies, and sharing what I learn along the way.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,azure,linux,git,github,postgres,redis" alt="Tech Stack" />
-</div>
+Always curious, always building, and occasionally breaking things.
 
-<br/>
+---
 
-### **Frameworks, Tools & Automation**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFDD54)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-FF5E00?style=for-the-badge&logo=llama&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-1A1A1A?style=for-the-badge&logo=crewai&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-FF6584?style=for-the-badge&logo=n8n&logoColor=white)
-![Ghost CMS](https://img.shields.io/badge/Ghost_CMS-15171A?style=for-the-badge&logo=ghost&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+### Open To
 
+* **AI Enthusiast:** Always tinkering with AI, agents, RAG, and finding new ways to make things smarter.
+* **Side Projects & Collaborations:** Happy to team up on interesting Python, FastAPI, and AI-powered projects.
+* **Building Stuff:** Open to freelance gigs, experiments, and turning random ideas into working software.
+* **Always Learning:** Exploring new tools, breaking things, fixing them, and learning along the way.
 
-## 🎓 Certifications & Focus
+---
 
-- 📜 **Microsoft Certified: Azure AI Fundamentals (AI-901)**
-- 🎯 **Preparing for:** Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)
-- ☁️ **Focus:** Cloud AI Workflows, RAG Architecture, Vector Databases, & Containerized Backends
+### YouTube Music Stats
+P.S. I'm a low-key fan of *`Cö shu Nie`*. 
+<p align="center">
+  <img width="200" alt="Screenshot 1" src="https://github.com/user-attachments/assets/7ac8cd48-b523-4999-8a9a-4affc99b4afc" />
+  <img width="200" alt="Screenshot 2" src="https://github.com/user-attachments/assets/843a62b3-a3c8-4ffb-b0f4-c4b6c2e09599" />
+  <img width="200" alt="Screenshot 3" src="https://github.com/user-attachments/assets/c8ea4f3f-59ab-48dc-8cbe-2cda6ea5b6b1" />
+  <img width="200"  alt="Screenshot 4" src="https://github.com/user-attachments/assets/fe8ab886-c6c2-4b51-bda4-fc28d64305e3" />
+</p>
 
+---
 
-## 🚀 Featured Projects
-
-> 🚧 *Projects are currently undergoing refactoring for upcoming public releases. Updated project showcases will be posted soon!*
-
-
-## 📊 GitHub Stats
-
+### Github Stats
 <table align="center">
   <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=NanaMein&show_icons=true&theme=radical" /></td>
-    <td><img src="https://github-readme-streak-stats.herokuapp.com/?user=NanaMein&theme=radical" /></td>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=NanaMein&show_icons=true&theme=radical" alt="GitHub Stats" /></td>
+    <td><img src="https://streak-stats.demolab.com/?user=NanaMein&theme=radical" alt="GitHub Streak" /></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NanaMein&layout=compact&theme=radical&hide_border=true" alt="Top Languages" /></td>
+    <td colspan="2" align="center"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NanaMein&layout=compact&theme=radical&hide_border=true" alt="Top Languages" /></td>
   </tr>
 </table>
 
+---
+### Let's Connect
 
-## 💬 Let's Connect!
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aevq1234@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/KAEUwsXmB7)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alfycodes@outlook.com)
 
+---
 
-### 🎮 Dev Life Stats (Unofficial but Fun!)
-| Metric | Value | Mood |
-|--------|-------|------|
-| ☕ Coffee Consumed | `∞` (Infinite) | 🫠 |
-| 🐛 Bugs Squashed | `142+` (and counting!) | 🎯 |
-| 🤖 LLM Calls Today | `1,337` (Leet!) | 🧠✨ |
-| 🌙 Late Night Commits | `89%` | 🦉 |
-| 💬 "It works on my machine" | `Rarely` (oops) | 🙈 |
-| 👀 Total Profile Visitors | ![Views](https://komarev.com/ghpvc/?username=NanaMein&color=blue&label=Total+Visitors) | 🫣💓 |
+### Tech Stack
 
+**Languages & Backend**
 
-## 🔥 Contribution Graph
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
-![Contribution Graph](https://ghchart.rshah.org/NanaMein?bg=1a1a1a&title=00ff00&line=ff0000&c1=ff6b6b&c2=4ecdc4&c3=45b7d1&c4=f9ca24)
+**AI Platforms & Orchestration**
+
+![Microsoft Foundry](https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Azure AI-901](https://img.shields.io/badge/Certified-Azure_AI--901-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Microsoft Agent Framework](https://img.shields.io/badge/Microsoft_Agent_Framework-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![CrewAI](https://img.shields.io/badge/CrewAI-FF5A5F?style=for-the-badge)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-4B32C3?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_SDK-412991?style=for-the-badge&logo=openai&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+**AI Coding Tools & Harnesses**
+
+![OpenCode](https://img.shields.io/badge/OpenCode-18181B?style=for-the-badge)
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
+
+**Knowledge Graphs, Memory & Vector Storage**
+
+![Zilliz Cloud](https://img.shields.io/badge/Zilliz_Cloud-1D4ED8?style=for-the-badge)
+![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=for-the-badge&logo=milvus&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Cognee](https://img.shields.io/badge/Cognee-6366F1?style=for-the-badge)
+
+**Databases & Caching**
+
+![Turso](https://img.shields.io/badge/Turso-4FF8D2?style=for-the-badge&logo=turso&logoColor=black)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+
+**Web, CMS & Frontend**
+
+![Ghost](https://img.shields.io/badge/Ghost_CMS-15171A?style=for-the-badge&logo=ghost&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTMX](https://img.shields.io/badge/HTMX-3366CC?style=for-the-badge&logo=htmx&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Handlebars](https://img.shields.io/badge/Handlebars-000000?style=for-the-badge&logo=handlebarsdotjs&logoColor=white)
+
+**Infrastructure & DevOps**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+
+**Remote Access & Developer Tools**
+
+![SSH](https://img.shields.io/badge/SSH-222222?style=for-the-badge&logo=openssh&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
