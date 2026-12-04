@@ -1,5 +1,4 @@
 
-
 ## Hi, I'm **`NanaMein`** 
 
 Former **Industrial Electronics & Automotive Diagnostics Technician** turned **AI & Backend Developer**.
@@ -23,12 +22,16 @@ Always curious, always building, and occasionally breaking things.
 
 ### YouTube Music Stats
 P.S. I'm a low-key fan of *`Cö shu Nie`*. 
-<p align="center">
-  <img width="200" alt="Screenshot 1" src="https://github.com/user-attachments/assets/7ac8cd48-b523-4999-8a9a-4affc99b4afc" />
-  <img width="200" alt="Screenshot 2" src="https://github.com/user-attachments/assets/843a62b3-a3c8-4ffb-b0f4-c4b6c2e09599" />
-  <img width="200" alt="Screenshot 3" src="https://github.com/user-attachments/assets/c8ea4f3f-59ab-48dc-8cbe-2cda6ea5b6b1" />
-  <img width="200"  alt="Screenshot 4" src="https://github.com/user-attachments/assets/fe8ab886-c6c2-4b51-bda4-fc28d64305e3" />
-</p>
+
+<table>
+  <tr>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/7ac8cd48-b523-4999-8a9a-4affc99b4afc" /></td>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/843a62b3-a3c8-4ffb-b0f4-c4b6c2e09599" /></td>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/171e25ec-42bb-4929-890f-ca2d0b28819a" /></td>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/c8ea4f3f-59ab-48dc-8cbe-2cda6ea5b6b1" /></td>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/fe8ab886-c6c2-4b51-bda4-fc28d64305e3" /></td>
+  </tr>
+</table>
 
 ---
 
