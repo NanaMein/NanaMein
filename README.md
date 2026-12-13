@@ -1,55 +1,6 @@
 
 ## Hi, I'm **`NanaMein`** 
-
-Former **Industrial Electronics & Automotive Diagnostics Technician** turned **AI & Backend Developer**.
-
-I initially got into AI as a way to future-proof my career, but somewhere along the way, I fell in love with coding and building things.
-
-Now I'm exploring the world of AI, backend development, and automation — turning ideas into working projects, experimenting with new technologies, and sharing what I learn along the way.
-
-Always curious, always building, and occasionally breaking things.
-
----
-
-### Open To
-
-* **AI Enthusiast:** Always tinkering with AI, agents, RAG, and finding new ways to make things smarter.
-* **Side Projects & Collaborations:** Happy to team up on interesting Python, FastAPI, and AI-powered projects.
-* **Building Stuff:** Open to freelance gigs, experiments, and turning random ideas into working software.
-* **Always Learning:** Exploring new tools, breaking things, fixing them, and learning along the way.
-
----
-
-### YouTube Music Stats
-P.S. I'm a low-key fan of *`Cö shu Nie`*. 
-
-<table>
-  <tr>
-    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/7ac8cd48-b523-4999-8a9a-4affc99b4afc" /></td>
-    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/843a62b3-a3c8-4ffb-b0f4-c4b6c2e09599" /></td>
-    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/171e25ec-42bb-4929-890f-ca2d0b28819a" /></td>
-    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/c8ea4f3f-59ab-48dc-8cbe-2cda6ea5b6b1" /></td>
-    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/fe8ab886-c6c2-4b51-bda4-fc28d64305e3" /></td>
-  </tr>
-</table>
-
----
-
-### Github Stats
-<table align="center">
-  <tr>
-    <td><img src="https://github-stats-extended.vercel.app/api?username=NanaMein&show_icons=true&theme=radical" alt="GitHub Stats" /></td>
-    <td><img src="https://streak-stats.demolab.com/?user=NanaMein&theme=radical" alt="GitHub Streak" /></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NanaMein&layout=compact&theme=radical&hide_border=true" alt="Top Languages" /></td>
-  </tr>
-</table>
-
----
-### Let's Connect
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alfycodes@outlook.com)
+  > _A pioneer of my own intrusive thoughts, endless curiosity, and love for coding. Just following wherever my mind takes me._
 
 ---
 
@@ -108,12 +59,55 @@ P.S. I'm a low-key fan of *`Cö shu Nie`*.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
-**Remote Access & Developer Tools**
+Former **Industrial Electronics & Automotive Diagnostics Technician** turned **AI & Backend Developer**.
 
-![SSH](https://img.shields.io/badge/SSH-222222?style=for-the-badge&logo=openssh&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+I initially got into AI as a way to future-proof my career, but somewhere along the way, I fell in love with coding and building things.
+
+Now I'm exploring the world of AI, backend development, and automation — turning ideas into working projects, experimenting with new technologies, and sharing what I learn along the way.
+
+Always curious, always building, and occasionally breaking things.
+
+---
+
+### Open To
+
+* **AI Enthusiast:** Always tinkering with AI, agents, RAG, and finding new ways to make things smarter.
+* **Side Projects & Collaborations:** Happy to team up on interesting Python, FastAPI, and AI-powered projects.
+* **Building Stuff:** Open to freelance gigs, experiments, and turning random ideas into working software.
+* **Always Learning:** Exploring new tools, breaking things, fixing them, and learning along the way.
+
+---
+
+### YouTube Music Stats
+P.S. I'm a low-key fan of *`Cö shu Nie`*. 
+
+<table>
+  <tr>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/7ac8cd48-b523-4999-8a9a-4affc99b4afc" /></td>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/843a62b3-a3c8-4ffb-b0f4-c4b6c2e09599" /></td>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/171e25ec-42bb-4929-890f-ca2d0b28819a" /></td>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/c8ea4f3f-59ab-48dc-8cbe-2cda6ea5b6b1" /></td>
+    <td><img width="180" height="300" src="https://github.com/user-attachments/assets/fe8ab886-c6c2-4b51-bda4-fc28d64305e3" /></td>
+  </tr>
+</table>
+
+---
+
+### Github Stats
+<table align="center">
+  <tr>
+    <td><img src="https://github-stats-extended.vercel.app/api?username=NanaMein&show_icons=true&theme=radical" alt="GitHub Stats" /></td>
+    <td><img src="https://streak-stats.demolab.com/?user=NanaMein&theme=radical" alt="GitHub Streak" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=NanaMein&layout=compact&theme=radical&hide_border=true" alt="Top Languages" /></td>
+  </tr>
+</table>
+
+---
+### Let's Connect
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alfycodes@outlook.com)
+
+
